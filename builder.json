@@ -1,0 +1,19 @@
+{
+  "project": "my_app",
+  "platform": "ios",
+  "github": {
+    "owner": "07310731",
+    "repo": "_budgettracker"
+  },
+  "provider": "github",
+  "codemagic": {},
+  "bitrise": {},
+  "ios": {},
+  "flutter": {
+    "version": "3.47.9",
+    "watch": {}
+  },
+  "reactNative": {},
+  "kmp": {},
+  "mobai": {}
+}
